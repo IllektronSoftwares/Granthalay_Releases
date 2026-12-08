@@ -1,1 +1,1 @@
-##Official APK releases of Granthalay by Illektron Softwares.
+Official APK releases of Granthalay by Illektron Softwares
